@@ -1,6 +1,6 @@
 # SecureTrack documentation
 
-This folder holds the working design notes for SecureTrack. The documents are meant to explain decisions that affect implementation, not to describe features as finished before they exist.
+This folder holds the working design notes for SecureTrack. The documents explain decisions that affect implementation; they should not describe a feature as finished before it exists.
 
 ## Documents
 
@@ -8,7 +8,7 @@ This folder holds the working design notes for SecureTrack. The documents are me
 |---|---|---|
 | [Requirements](requirements.md) | Product scope, users, functional and operational requirements | Draft |
 | [Architecture](architecture.md) | Runtime components and how requests and background work move through them | Draft |
-| [Database design](database-design.md) | Tables, relationships, constraints and historical data | In progress |
+| [Database design](database-design.md) | Tables, relationships, constraints, indexes and historical data | Draft for review |
 | [Folder structure](folder-structure.md) | Planned repository layout and file responsibilities | Pending |
 | [API specification](api-documentation.md) | Routes, access rules and request/response contracts | Pending |
 | [Security design](security-design.md) | Trust boundaries, threats and controls | Draft |
@@ -19,7 +19,7 @@ This folder holds the working design notes for SecureTrack. The documents are me
 
 Start with the requirements, then the architecture and database design. The API and security documents depend on those decisions. The folder structure should follow the module boundaries rather than dictate them.
 
-These notes will change as we learn from implementation and testing. When a decision changes, the relevant document and decision record should be updated together.
+These notes will change as we learn from implementation and testing. When a decision changes, update the relevant document and decision record together.
 
 ## Status convention
 
