@@ -60,7 +60,7 @@ A planned feature is not marked implemented. An implemented feature is not marke
 |---|---|
 | Requirements | Drafted |
 | System architecture | Drafted |
-| Database design | In progress |
+| Database design | Drafted for review |
 | Folder structure | Pending |
 | API specification | Pending |
 | Security design | Drafted |
