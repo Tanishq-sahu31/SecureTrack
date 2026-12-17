@@ -39,7 +39,7 @@ The project vision includes a sizeable toolset. To keep the build manageable, wo
 9. Add the remaining scanners and reports.
 10. Add AI/RAG and advanced infrastructure after the core is stable.
 
-The frontend can be developed alongside backend modules once the relevant API contract is agreed.
+The frontend can be developed alongside backend modules once the relevant API contract is agreed. The initial implementation focus is backend-first; avoid spending time polishing UI before the core workflow is working.
 
 ## Definition of done
 
@@ -61,7 +61,7 @@ A planned feature is not marked implemented. An implemented feature is not marke
 | Requirements | Drafted |
 | System architecture | Drafted |
 | Database design | Drafted for review |
-| Folder structure | Pending |
+| Folder structure | Drafted for review |
 | API specification | Pending |
 | Security design | Drafted |
 | Repository foundation | Pending |
