@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: securetrack-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: securetrack
+      POSTGRES_PASSWORD: securetrack_dev_password
+      POSTGRES_DB: securetrack_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - securetrack_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U securetrack -d securetrack_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  securetrack_data:
